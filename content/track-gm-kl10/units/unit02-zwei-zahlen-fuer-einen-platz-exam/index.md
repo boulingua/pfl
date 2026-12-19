@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Klub zgłasza 90 wizyt na boisku sportowym. Gmina mówi o zaledwie 26 różnych osobach. Niektórzy młodzież trenuje tam kilka razy w tygodniu. Obie liczby dotyczą maja. W dwa dni brama była zamknięta.
+Klub zgłasza 90 wizyt na boisku sportowym. Gmina mówi o zaledwie 26 różnych osobach. Niektórzy młodzi ludzie trenują tam kilka razy w tygodniu. Obie liczby dotyczą maja. Przez dwa dni brama była zamknięta.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern
@@ -79,7 +79,7 @@ Vergleiche jede Antwort mit der zugehörigen Aufgabenstellung. Prüfe besonders 
 2. Je ein Punkt für eine präzise beantwortbare Frage, die zutreffende Antwort und eine thematisch passende offene Frage. Als Bezug für die erste Frage eignet sich etwa der folgende Ausschnitt.
 
 {{< tl block >}}
-W dwa dni brama była zamknięta.
+Przez dwa dni brama była zamknięta.
 {{< /tl >}}
 
 3. Vergib je einen Punkt für die Umsetzung des Auftrags, einen korrekten Textbezug, die nachvollziehbare Reihenfolge und verständliche Formulierungen. Akzeptiere gleichwertige Lösungen. Ein bloßes Abschreiben erfüllt den Auftrag nicht. Bewerte denselben Fehler nur einmal.

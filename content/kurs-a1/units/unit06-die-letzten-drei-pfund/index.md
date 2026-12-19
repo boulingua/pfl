@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Preise im Supermarkt“ auf dem Lernblatt an. Falls du
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Mam trzy funty. Torba ryżu kosztuje dwa funty. Czerwona papryka kosztuje pięćdziesiąt pensów. Dwie papryki kosztują funt. Mogę kupić ryż i dwie papryki. Ile kosztuje cytryna?
+Mam trzy funty. Torebka ryżu kosztuje dwa funty. Czerwona papryka kosztuje pięćdziesiąt pensów. Dwie papryki kosztują funt. Mogę kupić ryż i dwie papryki. Ile kosztuje cytryna?
 {{< /tl >}}
 
 Zeichne zwei Spalten für Personen und Dinge. Setze einen Pfeil, wenn zwei Einträge zusammengehören. Schreibe ein Wort aus dem Text neben den Pfeil.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Mam trzy funty. Torba ryżu kosztuje dwa funty. 〔 … 〕 papryka kosztuje pięćdziesiąt pensów. Dwie papryki kosztują funt. Mogę kupić ryż i dwie papryki. Ile kosztuje cytryna?
+Mam trzy funty. Torebka ryżu kosztuje dwa funty. 〔 … 〕 papryka kosztuje pięćdziesiąt pensów. Dwie papryki kosztują funt. Mogę kupić ryż i dwie papryki. Ile kosztuje cytryna?
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

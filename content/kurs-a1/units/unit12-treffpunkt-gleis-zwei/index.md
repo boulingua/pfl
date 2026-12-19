@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Zug am Bahnsteig“ auf dem Lernblatt an. Falls du ohn
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Nasz pociąg odjeżdża o dwunastej. Spotkaj mnie przy zegarze o jedenastej trzydzieści. Czekaj! Zegar zniknął. Spotkaj mnie przy kasie biletowej na peronie numer dwa. Mam nasze bilety i mapę.
+Nasz pociąg odjeżdża o dwunastej. Spotkajmy się przy zegarze o jedenastej trzydzieści. Czekaj! Zegar zniknął. Spotkajmy się przy kasie biletowej na peronie numer dwa. Mam nasze bilety i mapę.
 {{< /tl >}}
 
 Zeichne zwei Spalten für Personen und Dinge. Setze einen Pfeil, wenn zwei Einträge zusammengehören. Schreibe ein Wort aus dem Text neben den Pfeil.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Nasz pociąg odjeżdża o dwunastej. Spotkaj mnie przy 〔 … 〕 o jedenastej trzydzieści. Czekaj! Zegar zniknął. Spotkaj mnie przy kasie biletowej na peronie numer dwa. Mam nasze bilety i mapę.
+Nasz pociąg odjeżdża o dwunastej. Spotkajmy się przy 〔 … 〕 o jedenastej trzydzieści. Czekaj! Zegar zniknął. Spotkajmy się przy kasie biletowej na peronie numer dwa. Mam nasze bilety i mapę.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

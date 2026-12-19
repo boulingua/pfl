@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Familienfoto“ auf dem Lernblatt an. Falls du ohne Bi
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Patrz na nasze zdjęcie. Moje dwie siostry są na schodach. Dziewczynka w niebieskim to Ada. Jej torba jest pod krzesłem. Mój tata jest obok Ady. Ja jestem na ostatnim stopniu.
+Spójrz na nasze zdjęcie. Moje dwie siostry są na schodach. Dziewczynka ubrana na niebiesko to Ada. Jej torba jest pod krzesłem. Mój tata jest obok Ady. Ja jestem na ostatnim stopniu.
 {{< /tl >}}
 
 Setze eine Marke dort, wo die erste Information endet. Vergleiche die folgenden Wörter mit dem Anfang. Was ist neu, was kennst du schon?
@@ -75,7 +75,7 @@ Setze eine Marke dort, wo die erste Information endet. Vergleiche die folgenden 
 **Aus dem Text**
 
 {{< tl block >}}
-Patrz · schodach · krzesłem · stopniu
+Spójrz · Dziewczynka · pod · stopniu
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Patrz na nasze zdjęcie. Moje dwie siostry są na 〔 … 〕. Dziewczynka w niebieskim to Ada. Jej torba jest pod krzesłem. Mój tata jest obok Ady. Ja jestem na ostatnim stopniu.
+Spójrz na nasze zdjęcie. Moje dwie siostry są na schodach. 〔 … 〕 ubrana na niebiesko to Ada. Jej torba jest pod krzesłem. Mój tata jest obok Ady. Ja jestem na ostatnim stopniu.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.
@@ -136,7 +136,7 @@ Gib deinem Gegenüber zuerst nur eine Fassung. Bitte um eine kurze Zusammenfassu
 3. Vergleiche die vollständige Schreibweise mit dem folgenden Abschnitt.
 
 {{< tl block >}}
-schodach
+Dziewczynka
 {{< /tl >}}
 
 Bei Aufgabe 4 muss die erste Antwort aus dem Text hervorgehen. Die zusätzliche Frage geht darüber hinaus. Bei Aufgabe 5 bleibt die Kernaussage erhalten. Eine andere Formulierung ist möglich, wenn sie den Zusammenhang wahrt.

@@ -37,7 +37,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Cześć, Mel. Są trzy kubki na półce. Twoja herbata jest w niebieskim pudełku na stole. Małe drzwi przy lodówce prowadzą do ogrodu.
+Cześć, Mel. Na półce stoją trzy kubki. Twoja herbata jest w niebieskim pudełku na stole. Małe drzwi przy lodówce prowadzą do ogrodu.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern
@@ -77,7 +77,7 @@ Vergleiche jede Antwort mit der zugehörigen Aufgabenstellung. Prüfe besonders 
 2. Je ein Punkt für eine präzise beantwortbare Frage, die zutreffende Antwort und eine thematisch passende offene Frage. Als Bezug für die erste Frage eignet sich etwa der folgende Ausschnitt.
 
 {{< tl block >}}
-Cześć, Mel. Są trzy kubki na półce. Twoja herbata jest w niebieskim pudełku na stole. Małe drzwi przy lodówce prowadzą do ogrodu.
+Cześć, Mel. Na półce stoją trzy kubki. Twoja herbata jest w niebieskim pudełku na stole. Małe drzwi przy lodówce prowadzą do ogrodu.
 {{< /tl >}}
 
 3. Vergib je einen Punkt für die Umsetzung des Auftrags, einen korrekten Textbezug, die nachvollziehbare Reihenfolge und verständliche Formulierungen. Akzeptiere gleichwertige Lösungen. Ein bloßes Abschreiben erfüllt den Auftrag nicht. Bewerte denselben Fehler nur einmal.

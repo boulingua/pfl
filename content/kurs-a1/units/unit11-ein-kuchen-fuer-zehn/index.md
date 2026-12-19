@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Geburtstagstorte“ auf dem Lernblatt an. Falls du ohn
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-W piątek są urodziny Paza. Mamy małe przyjęcie w domu o piątej. Przyjdzie dziesięć osób. Jest cytrynowy tort. Lubię cytryny? Mamy też banany. Proszę, przynieś kubek.
+W piątek Paz ma urodziny. Mamy małe przyjęcie w domu o piątej. Przyjdzie dziesięć osób. Jest cytrynowy tort. Lubisz cytryny? Mamy też banany. Proszę, przynieś kubek.
 {{< /tl >}}
 
 Setze eine Marke dort, wo die erste Information endet. Vergleiche die folgenden Wörter mit dem Anfang. Was ist neu, was kennst du schon?
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-W 〔 … 〕 są urodziny Paza. Mamy małe przyjęcie w domu o piątej. Przyjdzie dziesięć osób. Jest cytrynowy tort. Lubię cytryny? Mamy też banany. Proszę, przynieś kubek.
+W 〔 … 〕 Paz ma urodziny. Mamy małe przyjęcie w domu o piątej. Przyjdzie dziesięć osób. Jest cytrynowy tort. Lubisz cytryny? Mamy też banany. Proszę, przynieś kubek.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.
